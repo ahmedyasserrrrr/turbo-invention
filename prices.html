@@ -1,0 +1,982 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>UAE Visas Hero Section</title>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+  <style>
+    *{box-sizing:border-box;margin:0;padding:0;font-family:"Tajawal",sans-serif;}
+
+    body{
+      background:#fff;
+      overflow-x:hidden;
+    }
+
+    .hero{
+      position:relative;
+      width:100%;
+      height:60vh; /* يمكن تعديله */
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      text-align:center;
+      color:#fff;
+      overflow:hidden;
+    }
+
+    .hero img{
+      position:absolute;
+      top:0;
+      left:0;
+      width:100%;
+      height:100%;
+      object-fit:cover;
+      object-position:center;
+      z-index:0;
+    }
+
+    .hero::after{
+      content:"";
+      position:absolute;
+      inset:0;
+      background:rgba(0,0,0,0.45);
+      z-index:1;
+    }
+
+    .hero-content{
+      position:relative;
+      z-index:2;
+      padding:0 20px;
+      max-width:900px;
+    }
+
+    .hero-content h1{
+      font-size:clamp(32px,6vw,72px);
+      font-weight:800;
+      margin-bottom:1rem;
+      text-transform:uppercase;
+    }
+
+    .hero-content p{
+      font-size:clamp(14px,1.6vw,20px);
+      line-height:1.6;
+      color:#fff;
+    }
+
+    @media (max-width:600px){
+      .hero{height:50vh;}
+    }
+  </style>
+</head>
+<body>
+
+  <section class="hero">
+    <img src="img/pexels-rdne-8292896.jpg" alt="UAE Skyline">
+    <div class="hero-content">
+      <h1>UAE VISAS</h1>
+      <p>
+        The UAE provides various types of visas tailored to the purpose and duration of your visit.
+        Here are the most commonly requested visa types by travelers.
+      </p>
+    </div>
+  </section>
+
+  <!-- Tajawal font -->
+  <style>
+    /* كل الستايلات داخل this section scope */
+    .visa-section {
+      font-family: "Tajawal", sans-serif;
+      direction: rtl;
+      padding: 60px 24px;
+      background: #f4f4f4;
+      color: #111;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    .visa-section .container {
+      max-width: 1180px;
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    .visa-section .kicker {
+      font-size: 13px;
+      color: #7d7d7d;
+      margin-bottom: 8px;
+    }
+
+    .visa-section h2 {
+      font-size: 40px;
+      margin: 0 0 8px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+
+    .visa-section p.subtitle {
+      color: #6d6d6d;
+      margin-bottom: 36px;
+    }
+
+    .visa-section .grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 28px;
+      align-items: stretch;
+    }
+
+    /* Card */
+    .visa-section .visa-card {
+      background: #fff;
+      border-radius: 12px;
+      padding: 30px 28px 28px 28px;
+      box-shadow: 0 6px 18px rgba(12,12,12,0.06);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      position: relative;
+      min-height: 360px;
+      overflow: hidden;
+    }
+
+    /* small toggle pill */
+    .visa-section .toggle-pill {
+      display: inline-flex;
+      gap: 6px;
+      background: rgba(0,0,0,0.04);
+      padding: 6px;
+      border-radius: 10px;
+      align-items: center;
+      justify-content: center;
+      width: max-content;
+      margin: 6px auto 20px;
+    }
+
+    .visa-section .toggle-pill button {
+      border: none;
+      background: transparent;
+      padding: 8px 16px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 14px;
+      cursor: pointer;
+      color: #6b6b6b;
+    }
+
+    .visa-section .toggle-pill button.active {
+      background: #e6e6e6;
+      color: #2b2b2b;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.08) inset;
+    }
+
+    .visa-section .card-head {
+      text-align: left;
+      direction: ltr; /* price alignment left inside card */
+    }
+
+    .visa-section .meta-small {
+      font-size: 13px;
+      color: #9a9a9a;
+      margin-bottom: 10px;
+    }
+
+    .visa-section .title-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+
+    .visa-section .visa-title {
+      font-size: 20px;
+      font-weight: 800;
+      color: #111;
+      text-align: left;
+    }
+
+    .visa-section .visa-price {
+      font-size: 22px;
+      font-weight: 800;
+      color: #111;
+      white-space: nowrap;
+    }
+
+    .visa-section .divider {
+      height: 1px;
+      background: #e6e6e6;
+      margin: 14px 0 18px 0;
+      border-radius: 2px;
+    }
+
+    .visa-section .features {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      color: #6b6b6b;
+      font-size: 14px;
+      text-align: left;
+      padding-right: 6px;
+    }
+
+    .visa-section .features .feat {
+      display: flex;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .visa-section .feat .tick {
+      height: 16px;
+      width: 16px;
+      border-radius: 4px;
+      border: 2px solid #ccc;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: #2d8f3c;
+      font-size: 12px;
+    }
+
+    .visa-section .apply-row {
+      display: flex;
+      justify-content: center;
+      margin-top: 22px;
+    }
+
+    .visa-section .apply-btn {
+      background: #e96922;
+      color: #fff;
+      border: none;
+      padding: 12px 28px;
+      border-radius: 10px;
+      font-weight: 700;
+      cursor: pointer;
+      box-shadow: 0 6px 14px rgba(233,105,34,0.18);
+      transition: transform .14s ease, box-shadow .14s ease;
+    }
+
+    .visa-section .apply-btn:active { transform: translateY(1px); }
+
+    /* subtle rounded card inner border */
+    .visa-section .visa-card::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: 12px;
+      pointer-events: none;
+      box-shadow: 0 1px 0 rgba(255,255,255,0.6) inset;
+    }
+
+    /* Responsive */
+    @media (max-width: 980px) {
+      .visa-section .grid { grid-template-columns: repeat(2, 1fr); gap: 20px; }
+      .visa-section h2 { font-size: 34px; }
+    }
+
+    @media (max-width: 640px) {
+      .visa-section { padding: 36px 14px; }
+      .visa-section .grid { grid-template-columns: 1fr; }
+      .visa-section h2 { font-size: 28px; }
+      .visa-section .title-row { flex-direction: column; align-items: flex-start; gap: 8px; }
+      .visa-section .card-head { direction: rtl; } /* restore read direction */
+    }
+  </style>
+
+  <style>
+.nav-shell {
+  width: 100%;
+  position: fixed;
+  top: 0;
+  left: 0;
+  background: #fff;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+  z-index: 100;
+  font-family: 'Poppins', sans-serif;
+}
+.nav-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+.nav-brand {
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: #0b3551;
+  letter-spacing: 1px;
+}
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+.nav-links a {
+  text-decoration: none;
+  color: #111;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+.nav-links a:hover {
+  color: #ff8a00;
+}
+.nav-active {
+  border-bottom: 2px solid #ff8a00;
+  padding-bottom: 3px;
+}
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+}
+.nav-right span {
+  font-size: 15px;
+  font-weight: 500;
+}
+.nav-right i {
+  font-size: 11px;
+  margin-top: 1px;
+  color: #111;
+}
+.nav-icon {
+  font-size: 22px;
+  cursor: pointer;
+  display: none;
+  color: #111;
+}
+
+/* sidebar mobile */
+.sidebox {
+  position: fixed;
+  top: 0;
+  left: -270px;
+  width: 260px;
+  height: 100%;
+  background: #fff;
+  box-shadow: 4px 0 20px rgba(0,0,0,0.15);
+  transition: all 0.35s ease;
+  z-index: 999;
+  padding: 60px 24px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 26px;
+  opacity: 0;
+}
+.sidebox.open {
+  left: 0;
+  opacity: 1;
+}
+.sidebox a {
+  color: #111;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 15px;
+  transition: color 0.2s;
+}
+.sidebox a:hover {
+  color: #ff8a00;
+}
+.sidebox-close {
+  position: absolute;
+  top: 18px;
+  right: 18px;
+  font-size: 22px;
+  color: #111;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+.sidebox-close:hover {
+  color: #ff8a00;
+}
+.side-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.4);
+  display: none;
+  z-index: 998;
+}
+.side-overlay.show {
+  display: block;
+}
+
+/* mobile only */
+@media (max-width: 900px) {
+  .nav-links, .nav-right {
+    display: none;
+  }
+  .nav-icon {
+    display: block;
+  }
+}
+@media (min-width: 901px) {
+  .sidebox, .side-overlay {
+    display: none !important;
+  }
+}
+</style>
+
+
+<header class="nav-shell">
+  <div class="nav-inner">
+    <div class="nav-left">
+      <div class="nav-brand">Bedayat</div>
+      <nav class="nav-links">
+        <a href="index.html">HOME</a>
+  <a href="prices.html" class="nav-active">UAE VISAS & PRICES</a>
+  <a href="blog.html">BLOGS</a>
+  <a href="how.html">HOW TO APPLY</a>
+      </nav>
+    </div>
+    
+    <div class="nav-icon" id="menuToggle">
+      <i class="fa-solid fa-bars-staggered"></i>
+    </div>
+  </div>
+</header>
+
+<div class="side-overlay" id="overlay"></div>
+
+<div class="sidebox" id="sidebar">
+  <i class="fa-solid fa-xmark sidebox-close" id="closeSidebar"></i>
+  <a href="index.html">HOME</a>
+  <a href="prices.html">UAE VISAS & PRICES</a>
+  <a href="blog.html">BLOGS</a>
+  <a href="how.html">HOW TO APPLY</a>
+</div>
+
+<script>
+const menuBtn = document.getElementById('menuToggle');
+const sidebar = document.getElementById('sidebar');
+const overlay = document.getElementById('overlay');
+const closeBtn = document.getElementById('closeSidebar');
+
+menuBtn.onclick = () => {
+  sidebar.classList.add('open');
+  overlay.classList.add('show');
+};
+closeBtn.onclick = overlay.onclick = () => {
+  sidebar.classList.remove('open');
+  overlay.classList.remove('show');
+};
+</script>
+
+  <section class="visa-section" aria-label="Visa types section">
+    <div class="container">
+      <div class="kicker">Visa Types</div>
+      <h2>Choose Your visa type</h2>
+      <p class="subtitle">All visas are valid across the UAE and can be used for all modes of transport.</p>
+
+      <div class="grid">
+
+        <!-- Card 1 -->
+        <article class="visa-card" data-card-id="c1"
+                 data-regular-price="185" data-regular-validity="60 Days validity" data-regular-delivery="Delivered in 3-5 days"
+                 data-express-price="230" data-express-validity="60 Days validity" data-express-delivery="Delivered in 1-2 days">
+          <div>
+            <div class="toggle-pill" role="tablist" aria-label="Package switch">
+              <button class="toggle-btn active" data-plan="regular" aria-pressed="true">Regular</button>
+              <button class="toggle-btn" data-plan="express" aria-pressed="false">Express</button>
+            </div>
+
+            <div class="card-head">
+              <div class="meta-small">Regular</div>
+              <div class="title-row">
+                <div class="visa-title">14 Days Visa</div>
+                <div class="visa-price"><span class="currency">$</span><span class="price-value">185</span></div>
+              </div>
+            </div>
+
+            <div class="divider" aria-hidden="true"></div>
+
+            <div class="features" aria-live="polite">
+              <div class="feat"><span class="tick">✔</span><span class="feat-text delivery">Delivered in 3-5 days</span></div>
+              <div class="feat"><span class="tick">✔</span><span class="feat-text validity">60 Days validity</span></div>
+            </div>
+          </div>
+
+          <div class="apply-row">
+            <button class="apply-btn" type="button" aria-label="Apply now for 14 Days Visa">APPLY NOW ⟲</button>
+          </div>
+        </article>
+        <article class="visa-card" data-card-id="c1"
+                 data-regular-price="185" data-regular-validity="60 Days validity" data-regular-delivery="Delivered in 3-5 days"
+                 data-express-price="230" data-express-validity="60 Days validity" data-express-delivery="Delivered in 1-2 days">
+          <div>
+            <div class="toggle-pill" role="tablist" aria-label="Package switch">
+              <button class="toggle-btn active" data-plan="regular" aria-pressed="true">Regular</button>
+              <button class="toggle-btn" data-plan="express" aria-pressed="false">Express</button>
+            </div>
+
+            <div class="card-head">
+              <div class="meta-small">Regular</div>
+              <div class="title-row">
+                <div class="visa-title">14 Days Visa</div>
+                <div class="visa-price"><span class="currency">$</span><span class="price-value">185</span></div>
+              </div>
+            </div>
+
+            <div class="divider" aria-hidden="true"></div>
+
+            <div class="features" aria-live="polite">
+              <div class="feat"><span class="tick">✔</span><span class="feat-text delivery">Delivered in 3-5 days</span></div>
+              <div class="feat"><span class="tick">✔</span><span class="feat-text validity">60 Days validity</span></div>
+            </div>
+          </div>
+
+          <div class="apply-row">
+            <button class="apply-btn" type="button" aria-label="Apply now for 14 Days Visa">APPLY NOW ⟲</button>
+          </div>
+        </article>
+        <article class="visa-card" data-card-id="c1"
+                 data-regular-price="185" data-regular-validity="60 Days validity" data-regular-delivery="Delivered in 3-5 days"
+                 data-express-price="230" data-express-validity="60 Days validity" data-express-delivery="Delivered in 1-2 days">
+          <div>
+            <div class="toggle-pill" role="tablist" aria-label="Package switch">
+              <button class="toggle-btn active" data-plan="regular" aria-pressed="true">Regular</button>
+              <button class="toggle-btn" data-plan="express" aria-pressed="false">Express</button>
+            </div>
+
+            <div class="card-head">
+              <div class="meta-small">Regular</div>
+              <div class="title-row">
+                <div class="visa-title">14 Days Visa</div>
+                <div class="visa-price"><span class="currency">$</span><span class="price-value">185</span></div>
+              </div>
+            </div>
+
+            <div class="divider" aria-hidden="true"></div>
+
+            <div class="features" aria-live="polite">
+              <div class="feat"><span class="tick">✔</span><span class="feat-text delivery">Delivered in 3-5 days</span></div>
+              <div class="feat"><span class="tick">✔</span><span class="feat-text validity">60 Days validity</span></div>
+            </div>
+          </div>
+
+          <div class="apply-row">
+            <button class="apply-btn" type="button" aria-label="Apply now for 14 Days Visa">APPLY NOW ⟲</button>
+          </div>
+        </article>
+        <article class="visa-card" data-card-id="c1"
+                 data-regular-price="185" data-regular-validity="60 Days validity" data-regular-delivery="Delivered in 3-5 days"
+                 data-express-price="230" data-express-validity="60 Days validity" data-express-delivery="Delivered in 1-2 days">
+          <div>
+            <div class="toggle-pill" role="tablist" aria-label="Package switch">
+              <button class="toggle-btn active" data-plan="regular" aria-pressed="true">Regular</button>
+              <button class="toggle-btn" data-plan="express" aria-pressed="false">Express</button>
+            </div>
+
+            <div class="card-head">
+              <div class="meta-small">Regular</div>
+              <div class="title-row">
+                <div class="visa-title">14 Days Visa</div>
+                <div class="visa-price"><span class="currency">$</span><span class="price-value">185</span></div>
+              </div>
+            </div>
+
+            <div class="divider" aria-hidden="true"></div>
+
+            <div class="features" aria-live="polite">
+              <div class="feat"><span class="tick">✔</span><span class="feat-text delivery">Delivered in 3-5 days</span></div>
+              <div class="feat"><span class="tick">✔</span><span class="feat-text validity">60 Days validity</span></div>
+            </div>
+          </div>
+
+          <div class="apply-row">
+            <button class="apply-btn" type="button" aria-label="Apply now for 14 Days Visa">APPLY NOW ⟲</button>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="visa-card" data-card-id="c2"
+                 data-regular-price="205" data-regular-validity="60 Days validity" data-regular-delivery="Delivered in 3-5 days"
+                 data-express-price="265" data-express-validity="60 Days validity" data-express-delivery="Delivered in 1-2 days">
+          <div>
+            <div class="toggle-pill" role="tablist" aria-label="Package switch">
+              <button class="toggle-btn active" data-plan="regular" aria-pressed="true">Regular</button>
+              <button class="toggle-btn" data-plan="express" aria-pressed="false">Express</button>
+            </div>
+
+            <div class="card-head">
+              <div class="meta-small">Regular</div>
+              <div class="title-row">
+                <div class="visa-title">30 Days Visa</div>
+                <div class="visa-price"><span class="currency">$</span><span class="price-value">205</span></div>
+              </div>
+            </div>
+
+            <div class="divider" aria-hidden="true"></div>
+
+            <div class="features" aria-live="polite">
+              <div class="feat"><span class="tick">✔</span><span class="feat-text delivery">Delivered in 3-5 days</span></div>
+              <div class="feat"><span class="tick">✔</span><span class="feat-text validity">60 Days validity</span></div>
+            </div>
+          </div>
+
+          <div class="apply-row">
+            <button class="apply-btn" type="button" aria-label="Apply now for 30 Days Visa">APPLY NOW ⟲</button>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="visa-card" data-card-id="c3"
+                 data-regular-price="310" data-regular-validity="30 Days validity" data-regular-delivery="Delivered in 3-5 days"
+                 data-express-price="380" data-express-validity="30 Days validity" data-express-delivery="Delivered in 1-2 days">
+          <div>
+            <div class="toggle-pill" role="tablist" aria-label="Package switch">
+              <button class="toggle-btn active" data-plan="regular" aria-pressed="true">Regular</button>
+              <button class="toggle-btn" data-plan="express" aria-pressed="false">Express</button>
+            </div>
+
+            <div class="card-head">
+              <div class="meta-small">Regular</div>
+              <div class="title-row">
+                <div class="visa-title">30 Days Multiple Entry Visa</div>
+                <div class="visa-price"><span class="currency">$</span><span class="price-value">310</span></div>
+              </div>
+            </div>
+
+            <div class="divider" aria-hidden="true"></div>
+
+            <div class="features" aria-live="polite">
+              <div class="feat"><span class="tick">✔</span><span class="feat-text delivery">Delivered in 3-5 days</span></div>
+              <div class="feat"><span class="tick">✔</span><span class="feat-text validity">30 Days validity</span></div>
+            </div>
+          </div>
+
+          <div class="apply-row">
+            <button class="apply-btn" type="button" aria-label="Apply now for 30 Days Multiple Entry Visa">APPLY NOW ⟲</button>
+          </div>
+        </article>
+
+      </div> <!-- end grid -->
+    </div>
+  </section>
+
+  <script>
+    // JS: التعامل مع تبديل Regular / Express لكل بطاقة
+    (function () {
+      // helper to set active state and update card display
+      function setPlan(cardEl, plan) {
+        // toggle buttons active class and aria
+        const btns = cardEl.querySelectorAll('.toggle-btn');
+        btns.forEach(b => {
+          const isActive = b.getAttribute('data-plan') === plan;
+          b.classList.toggle('active', isActive);
+          b.setAttribute('aria-pressed', isActive ? 'true' : 'false');
+        });
+
+        // read data attributes for the plan
+        const price = cardEl.getAttribute('data-' + plan + '-price') || '';
+        const validity = cardEl.getAttribute('data-' + plan + '-validity') || '';
+        const delivery = cardEl.getAttribute('data-' + plan + '-delivery') || '';
+
+        // update UI
+        const priceValueEl = cardEl.querySelector('.price-value');
+        const validityEl = cardEl.querySelector('.feat-text.validity');
+        const deliveryEl = cardEl.querySelector('.feat-text.delivery');
+
+        if (priceValueEl) priceValueEl.textContent = price;
+        if (validityEl) validityEl.textContent = validity;
+        if (deliveryEl) deliveryEl.textContent = delivery;
+
+        // also update small meta label at top of card
+        const metaSmall = cardEl.querySelector('.meta-small');
+        if (metaSmall) metaSmall.textContent = (plan === 'regular') ? 'Regular' : 'Express';
+      }
+
+      // attach listeners for each card's toggle buttons
+      document.querySelectorAll('.visa-card').forEach(card => {
+        const toggleBtns = card.querySelectorAll('.toggle-btn');
+        toggleBtns.forEach(btn => {
+          btn.addEventListener('click', function () {
+            const plan = this.getAttribute('data-plan');
+            setPlan(card, plan);
+          });
+        });
+
+        // initial state (set according to which button is active)
+        const initial = card.querySelector('.toggle-btn.active');
+        if (initial) setPlan(card, initial.getAttribute('data-plan'));
+        else setPlan(card, 'regular');
+      });
+
+      // Handle Apply Now clicks (example: you can change to real navigation)
+      document.querySelectorAll('.apply-btn').forEach(btn => {
+        btn.addEventListener('click', function () {
+          // find parent card to know selected plan and product
+          const card = this.closest('.visa-card');
+          const activeBtn = card.querySelector('.toggle-btn.active');
+          const plan = activeBtn ? activeBtn.getAttribute('data-plan') : 'regular';
+          const title = card.querySelector('.visa-title')?.textContent?.trim() || '';
+          const price = card.querySelector('.price-value')?.textContent?.trim() || '';
+          // simple demo action:
+          alert('Applying for: ' + title + '\\nPlan: ' + plan + '\\nPrice: $' + price);
+          // In real system: redirect or call API / add to cart with data from data- attributes.
+        });
+      });
+    })();
+  </script>
+
+  <style>
+:root {
+  --main-blue: #0b3551;
+  --text-dark: #111;
+  --muted: #666;
+  --border: #e5e5e5;
+  --orange: #ff8a00;
+  --max-width: 1100px;
+}
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #fff;
+  color: var(--text-dark);
+}
+
+/* =====================
+   FOOTER
+===================== */
+.footer {
+  background: #fff;
+  padding: 60px 20px 0;
+  border-top: 1px solid transparent;
+}
+
+.footer-container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 40px;
+  align-items: flex-start;
+}
+
+.footer-social {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.footer-social a {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: var(--main-blue);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  font-size: 18px;
+  transition: 0.2s ease;
+}
+
+.footer-social a:hover {
+  opacity: 0.85;
+  transform: translateY(-3px);
+}
+
+/* ====== Columns ====== */
+.footer-col h3 {
+  font-size: 18px;
+  color: var(--main-blue);
+  font-weight: 600;
+  margin-bottom: 18px;
+}
+
+.footer-links {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.footer-links a {
+  color: var(--text-dark);
+  text-decoration: none;
+  font-weight: 400;
+  font-size: 15px;
+}
+
+.footer-links a:hover {
+  text-decoration: underline;
+}
+
+/* ====== Contact ====== */
+.footer-contact {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.footer-contact-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  color: var(--text-dark);
+}
+
+.footer-contact-item i {
+  color: var(--main-blue);
+  font-size: 16px;
+  min-width: 24px;
+  margin-top: 3px;
+}
+
+.footer-contact-item span {
+  font-size: 15px;
+  line-height: 1.4;
+}
+
+/* ====== Bottom Links ====== */
+.footer-bottom {
+  border-top: 1px solid var(--border);
+  margin-top: 35px;
+  padding-top: 14px;
+  padding-bottom: 30px;
+}
+
+.footer-bottom-links {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 18px;
+  font-size: 13px;
+}
+
+.footer-bottom-links a {
+  color: #6c757d;
+  text-decoration: none;
+  font-size: 13px;
+}
+
+.footer-bottom-links a:hover {
+  text-decoration: underline;
+}
+
+.footer-copy {
+  text-align: center;
+  font-size: 13px;
+  color: #111;
+  margin-top: 14px;
+}
+
+/* ====== Chat Floating Button ====== */
+.chat-btn {
+  position: fixed;
+  right: 22px;
+  bottom: 22px;
+  background: var(--orange);
+  color: #fff;
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+  cursor: pointer;
+  transition: transform 0.2s ease;
+  z-index: 99;
+}
+
+.chat-btn:hover {
+  transform: translateY(-3px);
+}
+
+/* ====== Responsive ====== */
+@media (max-width: 850px) {
+  .footer-container {
+    grid-template-columns: 1fr;
+    text-align: left;
+    gap: 35px;
+  }
+  .footer-social {
+    justify-content: flex-start;
+  }
+}
+</style>
+
+<footer class="footer">
+  <div class="footer-container">
+
+    <!-- Social -->
+    <div>
+      <div class="footer-social">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-tiktok"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+      </div>
+    </div>
+
+    <!-- Quick Links -->
+    <div class="footer-col">
+      <h3>Quick Links</h3>
+      <div class="footer-links">
+        <a href="#">Blogs</a>
+        <a href="#">Terms and Conditions</a>
+        <a href="#">Contact Us</a>
+      </div>
+    </div>
+
+    <!-- Contact -->
+    <div class="footer-col">
+      <h3>Get in touch</h3>
+      <div class="footer-contact">
+        <div class="footer-contact-item">
+          <i class="fas fa-phone"></i>
+          <span>+97144946106</span>
+        </div>
+        <div class="footer-contact-item">
+          <i class="fab fa-whatsapp"></i>
+          <span>+971508107710</span>
+        </div>
+        <div class="footer-contact-item">
+          <i class="fas fa-envelope"></i>
+          <span>info@edubaivisa.ae</span>
+        </div>
+        <div class="footer-contact-item">
+          <i class="fas fa-map-marker-alt"></i>
+          <span>Office 707, Burjuman Tower, Dubai, United Arab Emirates</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Bottom Links -->
+  <div class="footer-bottom">
+    <div class="footer-bottom-links">
+      <a href="#">About us</a>
+      <a href="#">Contact Us</a>
+      <a href="#">Cookie Policy</a>
+      <a href="#">Digital Services Act</a>
+      <a href="#">Legal Agreements</a>
+      <a href="#">Payment Guidelines</a>
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms and Conditions</a>
+    </div>
+
+    <div class="footer-copy">
+      © 2025 Copyrights by edubaivisa. All Rights Reserved by Only Tourism
+    </div>
+  </div>
+</footer>
+</body>
+
+</html>
+</body>
+</html>
